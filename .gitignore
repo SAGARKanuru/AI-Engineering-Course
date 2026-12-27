@@ -1,0 +1,15 @@
+# secrets
+.env
+*.env
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# vector databases and run outputs created by the scripts
+chroma_db/
+lc_db/
+help_db/
+*_db/
+outbox.json
+triaged.json

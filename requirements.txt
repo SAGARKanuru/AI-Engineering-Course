@@ -1,0 +1,15 @@
+openai>=3.0
+pydantic>=2.7
+numpy
+chromadb>=1.5
+pypdf
+rank-bm25
+langchain>=1.7
+langchain-core
+langchain-openai
+langchain-chroma
+langchain-text-splitters
+langgraph>=1.3
+fastapi
+uvicorn
+reportlab        # only for make_help_pdf.py
